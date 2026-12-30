@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AU Threat Digest — five things that hit business this week</title>
+<style>
+  :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --line:#30363d; --acc:#3fb950; --acc2:#58a6ff; --warn:#d29922; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:920px; margin:0 auto; padding:48px 22px 80px; }
+  header.top { display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--muted); letter-spacing:.08em; text-transform:uppercase; }
+  h1 { font-size:42px; line-height:1.1; margin:40px 0 8px; letter-spacing:-.02em; }
+  h1 span { color:var(--acc2); }
+  .lead { font-size:19px; max-width:780px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:36px 0; }
+  .stat { border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .stat b { display:block; font-size:26px; }
+  .stat small { color:var(--muted); }
+  h2 { margin-top:48px; font-size:22px; border-top:1px solid var(--line); padding-top:28px; }
+  h3 { margin:26px 0 4px; font-size:17px; }
+  .num { display:inline-block; width:26px; color:var(--acc); font-weight:700; }
+  .do { border-left:3px solid var(--acc); padding:2px 0 2px 12px; color:var(--fg); margin:6px 0 18px; }
+  .do b { color:var(--acc); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:13px; }
+  .muted { color:var(--muted); }
+  .cta { margin-top:44px; border:1px solid var(--acc); border-radius:10px; padding:22px; }
+  .cta b { color:var(--acc); }
+  a { color:var(--acc2); }
+  footer { margin-top:56px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><span>AX4 OSINT</span><span>AU Threat Digest · edition 31 Dec 2026</span></header>
+
+  <h1>AU <span>Threat Digest</span></h1>
+  <p class="lead">Five things that hit businesses in the last few days — ransomware victims, new breaches,
+  exploited CVEs and what is for sale on the boards — in 30 seconds. Rendered from public feeds we already
+  hold and filtered for an Australian SMB or MSP. <b>Edition 31 Dec 2026</b> (window 24–30 Dec).</p>
+
+  <div class="stats">
+    <div class="stat"><b>201</b><small>ransomware victims posted 24–29 Dec</small></div>
+    <div class="stat"><b>11</b><small>new breaches in HIBP, last 30 days</small></div>
+    <div class="stat"><b>283,566,533</b><small>accounts in those breaches</small></div>
+    <div class="stat"><b>66</b><small>exploited CVEs added, last 30 days</small></div>
+  </div>
+
+  <h2>Today's five</h2>
+
+  <h3><span class="num">1</span> 201 ransomware victims posted in six days across 44 groups</h3>
+  <p>Cumulative leak-site listings for 24–29 Dec: thegentlemen 26, Wasp 21, qilin 17, everest 13. Only 3 of the 201 victims are
+  Australian — the feeds are US-heavy, which is the whole reason for an AU filter.</p>
+  <div class="do"><b>Do:</b> check the list against your suppliers and insurers before a deal does.</div>
+
+  <h3><span class="num">2</span> The big one this month: DoorDash 2026 — 273,905,108 accounts</h3>
+  <p>Added to HIBP this month with 4,571,203 for Stanley Black &amp; Decker and 1,048,287 for Nestlé behind it.
+  Your staff's consumer logins leak long before the corporate tenant does.</p>
+  <div class="do"><b>Do:</b> password-spray watch on any staff email seen in a consumer breach; MFA everywhere.</div>
+
+  <h3><span class="num">3</span> New breaches this month (11 in the feed)</h3>
+  <table>
+    <tr><th>Breach</th><th>Domain</th><th>Breach date</th><th>Accounts</th></tr>
+<tr><td>DoorDash2026</td><td class=mono>doordash.com</td><td>2026-10-22</td><td>273,905,108</td></tr>
+<tr><td>StanleyBlackAndDecker</td><td class=mono>stanleyblackanddecker.com</td><td>2026-12-17</td><td>4,571,203</td></tr>
+<tr><td>LifeStance</td><td class=mono>lifestance.com</td><td>2026-12-01</td><td>1,683,676</td></tr>
+<tr><td>Nestle</td><td class=mono>nestle.com</td><td>2026-12-07</td><td>1,048,287</td></tr>
+<tr><td>BreachForums2026</td><td class=mono>bf.st</td><td>2026-12-01</td><td>711,462</td></tr>
+<tr><td>ARTE</td><td class=mono>arte.tv</td><td>2026-11-11</td><td>576,724</td></tr>
+<tr><td>BreachForumsBreachedSt</td><td class=mono>breached.st</td><td>2026-12-03</td><td>330,428</td></tr>
+<tr><td>LeakedCx</td><td class=mono>leaked.cx</td><td>2026-12-27</td><td>327,296</td></tr>
+  </table>
+  <div class="do"><b>Do:</b> if you use any of these services, force a credential reset on staff accounts.</div>
+
+  <h3><span class="num">4</span> 66 new exploited CVEs — 366 of 1,874 tracked are known-ransomware</h3>
+  <table>
+    <tr><th>CVE</th><th>Vendor</th><th>Product</th><th>Patch due</th></tr>
+<tr><td class=mono>CVE-2026-161211</td><td>Validator</td><td>Nu.Validator</td><td>2027-01-01</td></tr>
+<tr><td class=mono>CVE-2026-52728</td><td>pluginsGLPI</td><td>GenericObject</td><td>2027-01-01</td></tr>
+<tr><td class=mono>CVE-2020-15175</td><td>GLPI Project / Teclib</td><td>GLPI</td><td>2027-01-01</td></tr>
+  </table>
+  <div class="do"><b>Do:</b> the SonicWall SMA1000 authentication bypass has a US federal due date of 31 Dec — patch today.</div>
+
+  <h3><span class="num">5</span> What's for sale: 185 fresh threads on the boards, 40 of 62 listings are broker data</h3>
+  <p>Our board watch shows 185 active threads across DarkForums and Tenebris, and 40 of 62
+  breach-board posts are "fresh database" sales (broker feeds). Assume any customer list is already for sale.</p>
+  <div class="do"><b>Do:</b> treat customer email lists as public; plan for the phishing wave that follows a sale.</div>
+
+  <h2>How it's made</h2>
+  <p>One static page, rebuilt from our own databases — no backend, no login, no LLM in the loop:
+  <span class="mono">ransom-watch.db</span> (201 victims, 44 groups), <span class="mono">hibp-watch.db</span>
+  (1,067 breaches, 18,147,019,921 accounts on record), <span class="mono">exploit-radar.db</span> (CISA KEV, 1,874 entries),
+  <span class="mono">forums-watch.db</span> + <span class="mono">breach-board.db</span> (dark-web boards). All public data.
+  The AU lens: we also hold 1,046,732 Australian licence-register rows — see <a href="https://ax4consultants-lab.github.io/au-exposed/">AU Exposed</a>.</p>
+
+  <div class="cta">
+    <p><b>Want this at 07:00?</b> The 30-second morning edition by email — open an issue on
+    <a href="https://github.com/ax4consultants-lab/ax4-s3-threat-digest/issues">the repo</a> with the word <span class="mono">SUBSCRIBE</span>
+    and your address, or tell us which of the five you'd actually act on. That is the whole test of this page.</p>
+  </div>
+
+  <footer>AX4 OSINT · AU Threat Digest · edition 31 Dec 2026 · data: public breach/ransom/exploit feeds as of 30 Dec 2026 ·
+  <a href="https://github.com/ax4consultants-lab/ax4-s3-threat-digest">source</a></footer>
+</div>
+</body>
+</html>
